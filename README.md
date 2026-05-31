@@ -4768,22 +4768,3 @@ https://your-railway-backend.railway.app/api/health
 🔌 后端：https://your-railway-backend.railway.app
 🗄️ 数据库：PostgreSQL on Railway
 ```
-
----
-
-## 📊 现在告诉我
-
-**你现在到了哪一步？**
-
-```
-1️⃣  "我正在创建 Vercel 账号"
-2️⃣  "Vercel 前端已部署成功"
-3️⃣  "我正在创建 Railway 账号"
-4️⃣  "Railway 后端已部署成功"
-5️⃣  "我已经初始化数据库"
-6️⃣  "一切都部署完成了！"
-7️⃣  "我遇到问题，需要帮助"
-```
-
----
-
